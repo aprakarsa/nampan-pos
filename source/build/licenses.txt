@@ -1,0 +1,8 @@
+Nampan POS is built with these open-source parts:
+
+Qt 6 and PySide6      GNU LGPL v3      https://www.qt.io/licensing/open-source-lgpl-obligations
+Python                PSF License      https://docs.python.org/3/license.html
+SQLite                Public domain    https://www.sqlite.org/copyright.html
+XlsxWriter            BSD 2-Clause     https://github.com/jmcnamara/XlsxWriter
+
+Qt and PySide6 are used unchanged, as separate files in the _internal folder, and can be replaced with your own build.
